@@ -1,2 +1,11 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^docs$
+^site$
+^scripts$
+^\.github$
+^zensical\.toml$
+^\.markdownlint\.jsonc$
+^\.markdownlintignore$
+^\.spellcheck\.yml$
+^\.wordlist\.txt$

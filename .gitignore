@@ -39,8 +39,8 @@ vignettes/*.pdf
 # R Environment Variables
 .Renviron
 
-# pkgdown site
-docs/
+# Zensical website
+site/
 
 # translation temp files
 po/*~
@@ -48,3 +48,5 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 .Rproj.user
+
+wordlist.dic
