@@ -1,5 +1,12 @@
 # popjustr
 
+!!! warning "This package is obsolete"
+
+    The goal of popjustr was to work with the data from the
+    [Popjustice forums](https://forum.popjustice.com/).
+    These forums have closed and their data has been deleted,
+    so this package has become obsolete.
+
 R package to read the posts from the
 [Popjustice forums](https://forum.popjustice.com/).
 
