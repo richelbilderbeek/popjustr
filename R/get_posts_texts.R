@@ -1,5 +1,10 @@
-#' Return the main texts of a posts in a website
-#' @return the text of that post
+#' Get the users and texts of the posts on a forum page
+#' @param url the URL of a forum page, or the path to a saved forum page
+#' @return a tibble with one row per post, with the columns
+#'   `i` (the index of the post on the page),
+#'   `user` (the user that wrote the post) and
+#'   `text` (the text of the post)
+#' @export
 get_posts_texts <- function(url) {
   # url <- "https://forum.popjustice.com/threads/bops-basically-2-73-1-she-serves-this-up-so-good-unhnhh-73-2-kind-of-banger-theyd-play-in-a-straight-club-derrogatory.76049/page-6" # nolint
   webpage <- rvest::read_html(url)

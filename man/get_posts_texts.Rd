@@ -2,13 +2,19 @@
 % Please edit documentation in R/get_posts_texts.R
 \name{get_posts_texts}
 \alias{get_posts_texts}
-\title{Return the main texts of a posts in a website}
+\title{Get the users and texts of the posts on a forum page}
 \usage{
 get_posts_texts(url)
 }
+\arguments{
+\item{url}{the URL of a forum page, or the path to a saved forum page}
+}
 \value{
-the text of that post
+a tibble with one row per post, with the columns
+\code{i} (the index of the post on the page),
+\code{user} (the user that wrote the post) and
+\code{text} (the text of the post)
 }
 \description{
-Return the main texts of a posts in a website
+Get the users and texts of the posts on a forum page
 }

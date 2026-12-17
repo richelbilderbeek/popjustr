@@ -2,13 +2,20 @@
 % Please edit documentation in R/get_post_text.R
 \name{get_post_text}
 \alias{get_post_text}
-\title{Get the text of a post}
+\title{Get the texts of the posts on a forum page}
 \usage{
-get_post_text()
+get_post_text(
+  url =
+    "https://forum.popjustice.com/threads/bops-basically-2-73-1-she-serves-this-up-so-good-unhnhh-73-2-kind-of-banger-theyd-play-in-a-straight-club-derrogatory.76049/page-6"
+)
+}
+\arguments{
+\item{url}{the URL of a forum page, or the path to a saved forum page.
+Default: a page of the 'bops, basically 2' thread}
 }
 \value{
-the text of that post
+the texts of the posts on that page
 }
 \description{
-Get the text of a post
+Get the texts of the posts on a forum page
 }

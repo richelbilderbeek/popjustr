@@ -9,3 +9,4 @@
 ^\.markdownlintignore$
 ^\.spellcheck\.yml$
 ^\.wordlist\.txt$
+^LICENSE$

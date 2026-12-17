@@ -12,14 +12,14 @@ License: GPL-3
 Encoding: UTF-8
 RoxygenNote: 7.3.2
 Imports:
-    readr,
-    stringr
+    rvest,
+    stringr,
+    tibble
 Suggests:
     dplyr,
     knitr,
     rmarkdown,
     testthat (>= 3.0.0),
-    tibble,
     tidyr
 URL: https://github.com/richelbilderbeek/popjustr
 BugReports: https://github.com/richelbilderbeek/popjustr/issues

@@ -21,13 +21,14 @@ as a table with the columns `i`, `user` and `text`.
 
 ```r
 url <- "https://forum.popjustice.com/threads/bops-basically-2-73-1-she-serves-this-up-so-good-unhnhh-73-2-kind-of-banger-theyd-play-in-a-straight-club-derrogatory.76049/page-6"
-popjustr:::get_posts_texts(url)
+get_posts_texts(url)
 ```
 
 ## `get_post_text`
 
-Get the texts of the posts on one example forum page.
+Get the texts of the posts on a forum page.
+Without a URL, a page of the 'bops, basically 2' thread is used.
 
 ```r
-popjustr:::get_post_text()
+get_post_text()
 ```
